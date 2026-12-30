@@ -1,0 +1,96 @@
+# Time window or more samples? Sentinel-2 turbidity models in six river systems
+
+Code, open data and result tables for a study on how to plan field samples for
+satellite turbidity models: **is it better to use few same-day samples, or more
+samples with a time gap between field value and image?**
+
+The work uses Sentinel-2 images and public turbidity records (2017-2026) of
+**66 stations in six river systems**: Missouri + Kansas, the California Delta,
+the Upper Colorado and the Ohio basin (USA), the tidal Elbe (Germany) and the
+Nakdong (South Korea).
+
+> **Status: paper in preparation (Anali et al.).** Numbers and figures can still
+> change before publication. The Elbe in Saxony, used here only for comparison,
+> has its own repository and its own paper.
+
+## Main results so far
+
+| Question | Short answer |
+|---|---|
+| What does a gap cost? | Error rise at a 2-day gap, log scale: tidal Elbe -0.4 %, Nakdong +1.5 %, California Delta +4.3 %, Ohio basin +9.9 %, Missouri + Kansas +12.1 %, Upper Colorado +16.2 %. In raw units (FNU, NTU) the cost is higher in the muddy rivers. |
+| More samples or closer samples? | For visits that are not timed to the satellite, same-day pairs only were the worst choice in all six systems (random forest). After one year a window of ±2 days was best in five systems and ±1 day on the Upper Colorado. |
+| Better than a wider window? | Visits on clear overpass days gave the lowest error in all six systems (best case, because a perfect weather forecast is assumed). |
+| Can the cost be predicted before sampling? | Partly. The ratio "change of turbidity / model error" gave the right level for a system within 5 points, but **not** the order of its stations. The verdict was "mixed" in all four tests that were written down before the results. |
+| How many local samples? | 50 samples of the river itself were enough in five systems, 100 on the Nakdong. |
+
+Details, limits and wording: [`docs/results_summary.md`](docs/results_summary.md).
+
+## Where to find what
+
+```
+river-turbidity-time-window/
+├─ 00_prepare_data_root.py   makes the working folders and builds the pairs tables
+├─ studies/                  all scripts, one folder per study, run in number order
+│  ├─ 1_missouri_kansas/     ├─ 5_fast_rivers/        (Upper Colorado, Ohio basin)
+│  ├─ 2_california_delta/    ├─ 6_window_vs_samples/  (main result of the paper)
+│  ├─ 3_tidal_elbe/          ├─ 7_pattern_study/      (needs data that are not public)
+│  └─ 4_nakdong/             └─ 8_paper_figures/
+├─ data/                     satellite predictors, open field data, image points
+├─ results/                  result tables of every study (CSV)
+├─ docs/
+│  ├─ pipeline.md            every step: script, input, output, rules
+│  ├─ methods.md             design and settings of all tests
+│  ├─ data_sources.md        every data source, its terms, and what is NOT here
+│  ├─ data_dictionary.md     meaning of the files and columns
+│  ├─ stations.csv           all 66 stations with coordinates and pair counts
+│  ├─ results_summary.md     results, limits, exploratory parts
+│  ├─ decisions.md           why the study was done this way
+│  └─ study_plans/           six dated plans with predictions and change logs
+├─ .Renviron.example         paths to set
+├─ CITATION.cff
+└─ LICENSE                   MIT (code only)
+```
+
+## Quick start
+
+1. Install **R 4.3 or newer** (packages `ranger`, `randomForest`, `ggplot2`, `patchwork`,
+   `ggrepel`, `ragg`, `sf`) and **Python 3.10 or newer** (`pip install -r requirements.txt`).
+2. Prepare the working folders outside the repository (about one minute):
+   ```
+   python 00_prepare_data_root.py "E:/river_data"
+   ```
+3. Copy `.Renviron.example` to `.Renviron`, change the paths to your data root, restart R.
+4. Run the scripts of a study in number order from the repository folder, for example:
+   ```
+   Rscript studies/3_tidal_elbe/04_local_model_tidal_elbe.R
+   ```
+The full order with inputs and outputs is in [`docs/pipeline.md`](docs/pipeline.md).
+
+## What can be repeated from this repository alone
+
+| Part | Possible? |
+|---|---|
+| Pairs tables of Missouri + Kansas, Delta, Upper Colorado, Ohio basin | Yes. Checked: identical to the files used in the study |
+| Local models, gap tests, predictions, stations-or-dates tests of five systems | Yes |
+| Window against number of samples, five systems | Yes |
+| Everything on the Nakdong | After you download the field values from the agency |
+| Transfer of older models (scripts `*transfer_repair*`, `09_q2_*`, `16_*`), the comparisons `08_*` and `18_*`, the pattern study | No, they need Vistula and Elbe (Saxony) field data that are not public |
+
+## Data and terms
+
+Field data: U.S. Geological Survey; Wasserstraßen- und Schifffahrtsverwaltung des Bundes
+(kuestendaten.de); National Institute of Environmental Research, South Korea (not included).
+**Contains modified Copernicus Sentinel data 2017-2026.** Water areas of the maps:
+© OpenStreetMap contributors, Overture Maps Foundation. See
+[`docs/data_sources.md`](docs/data_sources.md).
+
+## Use of AI tools
+
+The AI assistant Claude (Anthropic) was used to help write, run and check analysis code, and to
+draft documentation and figures. The author chose the questions and the rivers and approved the
+study plans before the models were run, and takes responsibility for the content.
+
+## Licence and citation
+
+Code: MIT (`LICENSE`). Data keep the terms of their sources. How to cite: `CITATION.cff`.
+A DOI (Zenodo) will be added when the paper is submitted.

@@ -1,0 +1,67 @@
+code,system,part,station,agency,site_id,image_lon,image_lat,same_day_pairs,pairs_in_gap_test,median_turbidity,unit
+mk,Missouri + Kansas,Kansas,DeSoto,USGS,06892350,-94.96758,38.982582,539,463,38.6,FNU
+mk,Missouri + Kansas,Kansas,LakeQuivira,USGS,06892518,-94.792409,39.044874,601,547,34.5,FNU
+mk,Missouri + Kansas,Kansas,Ogden,USGS,06879150,-96.716678,39.090713,132,111,28.4,FNU
+mk,Missouri + Kansas,Kansas,Topeka,USGS,06888990,-95.713293,39.073116,255,221,40.2,FNU
+mk,Missouri + Kansas,Kansas,Wamego,USGS,06887500,-96.302796,39.196734,335,307,30.8,FNU
+mk,Missouri + Kansas,Missouri,CouncilBluffs,USGS,06610505,-95.861728,41.187721,155,116,25.2,FNU
+mk,Missouri + Kansas,Missouri,Hermann,USGS,06934500,-91.441416,38.709157,283,226,58.5,FNU
+mk,Missouri + Kansas,Missouri,LaPlatte,USGS,410333095530101,-95.882439,41.061834,186,166,23.8,FNU
+mk,Missouri + Kansas,Missouri,Napoleon,USGS,06894650,-94.061177,39.13528,140,128,32.9,FNU
+mk,Missouri + Kansas,Missouri,Omaha,USGS,412126095565201,-95.949054,41.355914,169,118,25.2,FNU
+mk,Missouri + Kansas,Missouri,Randolph,USGS,06893060,-94.494442,39.150353,629,542,37.3,FNU
+mk,Missouri + Kansas,Missouri,StJoseph,USGS,06818000,-94.858434,39.755435,643,614,26.9,FNU
+dl,California Delta,Cache Slough,CacheSl_Hastings,USGS,11455280,-121.707849,38.274801,105,97,2.8,FNU
+dl,California Delta,Cache Slough,CacheSl_Liberty,USGS,11455315,-121.683028,38.243884,410,387,5.4,FNU
+dl,California Delta,Cache Slough,CacheSl_Ryer,USGS,11455385,-121.657092,38.194024,379,367,6.4,FNU
+dl,California Delta,Central and south,DutchSlough,USGS,11313433,-121.669064,38.012746,357,311,3.8,FNU
+dl,California Delta,Central and south,LittlePotatoSl,USGS,11336790,-121.495667,38.097532,365,346,2.7,FNU
+dl,California Delta,Central and south,MiddleRiver,USGS,11312676,-121.532747,37.942451,373,338,2.4,FNU
+dl,California Delta,Central and south,SJ_Jersey,USGS,11337190,-121.690219,38.052908,433,413,5.7,FNU
+dl,California Delta,Central and south,SJ_Prisoners,USGS,11313460,-121.55763,38.060728,124,110,4.7,FNU
+dl,California Delta,Lower Sacramento,Mallard,USGS,11185185,-121.919781,38.043977,367,313,17.4,FNU
+dl,California Delta,Lower Sacramento,Sac_Decker,USGS,11455478,-121.735928,38.092342,201,191,10.6,FNU
+dl,California Delta,Lower Sacramento,Sac_RioVista,USGS,11455420,-121.685914,38.153346,141,134,4.8,FNU
+dl,California Delta,Lower Sacramento,Sac_Toland,USGS,11455485,-121.766755,38.076537,211,198,15.4,FNU
+dl,California Delta,Ship channel,ShipCh_Clarksburg,USGS,11455136,-121.615165,38.405495,232,213,31.0,FNU
+dl,California Delta,Ship channel,ShipCh_Courtland,USGS,11455142,-121.644163,38.342933,409,396,23.0,FNU
+dl,California Delta,Ship channel,ShipCh_Freeport,USGS,11455095,-121.584455,38.476771,260,248,19.3,FNU
+dl,California Delta,Ship channel,ShipCh_Marker51,USGS,11455338,-121.672854,38.237822,270,262,6.6,FNU
+dl,California Delta,Ship channel,ShipCh_RioVista,USGS,11455335,-121.66762,38.255426,189,180,5.4,FNU
+dl,California Delta,Upper Sacramento,DeltaCrossCh,USGS,11336600,-121.50372,38.244799,377,333,3.9,FNU
+dl,California Delta,Upper Sacramento,Sac_AboveDCC,USGS,11447890,-121.518977,38.25878,298,274,6.2,FNU
+dl,California Delta,Upper Sacramento,Sac_BelowGeorgiana,USGS,11447905,-121.524289,38.239112,369,313,5.1,FNU
+dl,California Delta,Upper Sacramento,Sac_Freeport,USGS,11447650,-121.501796,38.454926,473,463,6.0,FNU
+te,Tidal Elbe,Hamburg,Blankenese,Institut fuer Hygiene und Umwelt Hamburg,Blankenese_WGMN,9.805095,53.554469,232,189,63.1,FNU
+te,Tidal Elbe,Hamburg,Bunthaus,Institut fuer Hygiene und Umwelt Hamburg,Bunthaus_WGMN,10.06602,53.461279,119,85,19.7,FNU
+te,Tidal Elbe,Hamburg,Seemannshoeft,Institut fuer Hygiene und Umwelt Hamburg,Seemannshoeft_WGMN,9.886637,53.541308,220,176,48.6,FNU
+te,Tidal Elbe,Lower river,D1_Hanskalbsand,WSA Elbe-Nordsee,LZ_hanskalbsand_oberflaeche,9.672908,53.566971,331,323,92.9,FNU
+te,Tidal Elbe,Lower river,D2_Juelsand,WSA Elbe-Nordsee,LZ_juelsand_oberflaeche,9.567463,53.608417,325,319,98.2,FNU
+te,Tidal Elbe,Lower river,D3_Pagensand,WSA Elbe-Nordsee,LZ_pagensand_nord_oberflaeche,9.477345,53.712268,312,304,124.7,FNU
+te,Tidal Elbe,Lower river,D4_Rhinplate,WSA Elbe-Nordsee,LZ_rhinplate_nord_oberflaeche,9.37446,53.796854,309,298,88.7,FNU
+te,Tidal Elbe,Lower river,Grauerort,NLWKN,FGG_Elbe_012,9.497234,53.677132,344,324,84.5,FNU
+nk,Nakdong,Lower,Changam,NIER,S02008,128.831488,35.383039,243,203,5.8,NTU
+nk,Nakdong,Lower,Cheongam,NIER,S02006,128.518289,35.394639,251,217,5.1,NTU
+nk,Nakdong,Lower,Chilseo,NIER,S02007,128.447437,35.385319,245,205,6.9,NTU
+nk,Nakdong,Lower,Goryeong,NIER,S02002,128.38515,35.756675,450,389,4.6,NTU
+nk,Nakdong,Lower,Jeokpo,NIER,S02005,128.355134,35.610635,489,358,4.5,NTU
+nk,Nakdong,Lower,Sangdong,NIER,S02017,128.934352,35.347792,230,181,3.8,NTU
+nk,Nakdong,Upper,Chilgok,NIER,S02015,128.387406,36.067375,455,342,4.8,NTU
+nk,Nakdong,Upper,Dasan,NIER,S02009,128.409895,35.850927,494,416,4.2,NTU
+nk,Nakdong,Upper,Dogae,NIER,S02021,128.342184,36.269984,465,390,3.2,NTU
+nk,Nakdong,Upper,Haepyeong,NIER,S02012,128.366861,36.192044,495,402,3.1,NTU
+nk,Nakdong,Upper,Hoesang,NIER,S02022,128.259641,36.451428,401,299,3.1,NTU
+nk,Nakdong,Upper,Sinam,NIER,S02020,128.307159,36.403392,446,327,3.6,NTU
+nk,Nakdong,Upper,Waegwan,NIER,S02003,128.391645,35.978141,422,323,4.6,NTU
+uc,Upper Colorado,Colorado_Gunnison,Cameo,USGS,09095500,-108.260478,39.253561,280,259,17.8,FNU
+uc,Upper Colorado,Colorado_Gunnison,Cisco,USGS,09180500,-109.296252,38.811348,163,124,68.8,FNU
+uc,Upper Colorado,Colorado_Gunnison,GunnisonGJ,USGS,09152500,-108.454307,38.976143,234,210,42.4,FNU
+uc,Upper Colorado,Colorado_Gunnison,StateLine,USGS,09163500,-109.026445,39.132506,253,193,62.0,FNU
+uc,Upper Colorado,Green,GreenRiverUT,USGS,09315000,-110.150435,38.987023,350,197,207.5,FNU
+uc,Upper Colorado,Green,Jensen,USGS,09261000,-109.236748,40.41176,302,248,27.7,FNU
+oh,Ohio basin,Ohio_main,Ironton,USGS,03216070,-82.686596,38.528036,533,499,11.0,FNU
+oh,Ohio basin,Ohio_main,Olmsted,USGS,03612600,-89.05734,37.183608,193,132,18.7,FNU
+oh,Ohio basin,Tributaries,Hazleton,USGS,03374100,-87.55569,38.489883,550,477,37.3,FNU
+oh,Ohio basin,Tributaries,Lockport,USGS,03290500,-84.960144,38.441906,306,219,8.5,FNU
+oh,Ohio basin,Tributaries,NewHarmony,USGS,03378500,-87.9444,38.127938,399,305,36.4,FNU
+oh,Ohio basin,Tributaries,Spottsville,USGS,03321500,-87.407268,37.855186,447,388,20.1,FNU

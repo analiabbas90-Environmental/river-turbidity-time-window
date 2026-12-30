@@ -1,0 +1,13 @@
+numpy
+pandas
+# image points and satellite checks (01_*.py, scl.py, freq.py)
+rasterio
+pyproj
+mgrs
+scipy
+matplotlib
+# extra tests of the tidal Elbe (14_extra_tests_judge.py)
+xgboost
+# review PDF of the figures (make_pdf.py)
+reportlab
+pillow

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or the result tables, please cite it as below."
+title: "Time window or more samples? Sentinel-2 turbidity models in six river systems: code and data"
+type: software
+authors:
+  - family-names: Anali
+    given-names: Abbas
+    affiliation: "University of Milan (UniMi)"
+    orcid: "https://orcid.org/0009-0000-3184-5872"
+version: 0.1.0
+date-released: 2026-12-30
+license: MIT
+keywords:
+  - Sentinel-2
+  - turbidity
+  - random forest
+  - match-up time window
+  - field sampling design
+  - river monitoring
