@@ -1,0 +1,22 @@
+part,station,images_all,clear_dates,same_day_pairs,matched_days,matched_hours,median_fnu,p95_fnu,max_fnu,n_above98,n_b11,n_zero,n_provisional,width_m,years
+Cache Slough,CacheSl_Hastings,736,486,105,97,101,2.8,19.1,87.8,0,3,17,4,300.0,5
+Cache Slough,CacheSl_Liberty,736,499,410,387,375,5.4,26.6,136.2,2,13,33,42,349.3,9
+Cache Slough,CacheSl_Ryer,736,501,379,367,369,6.4,29.4,144.8,3,16,94,53,272.0,8
+Central and south,DutchSlough,736,487,357,311,321,3.8,11.5,54.9,0,57,60,93,100.0,9
+Central and south,LittlePotatoSl,736,476,365,346,352,2.7,9.3,39.9,0,56,46,98,100.0,9
+Central and south,MiddleRiver,736,501,373,338,341,2.4,6.7,20.1,0,51,67,98,180.0,9
+Central and south,SJ_Jersey,736,509,433,413,419,5.7,16.5,43.4,0,29,83,48,269.1,9
+Central and south,SJ_Prisoners,736,494,124,110,119,4.7,11.5,22.2,0,7,40,0,424.3,4
+Lower Sacramento,Mallard,736,507,367,313,330,17.4,37.6,98.0,1,31,15,0,367.7,9
+Lower Sacramento,Sac_Decker,736,490,201,191,198,10.6,20.2,122.7,1,11,22,0,594.0,6
+Lower Sacramento,Sac_RioVista,736,494,141,134,139,4.8,20.5,98.2,1,1,35,0,715.5,4
+Lower Sacramento,Sac_Toland,736,512,211,198,201,15.4,34.4,112.3,1,23,15,102,550.3,5
+Ship channel,ShipCh_Clarksburg,714,482,232,213,188,31.0,59.5,78.3,0,7,11,102,223.6,6
+Ship channel,ShipCh_Courtland,720,475,409,396,382,23.0,46.4,89.0,0,19,12,98,164.9,9
+Ship channel,ShipCh_Freeport,714,473,260,248,247,19.3,41.9,74.5,0,16,9,102,141.4,6
+Ship channel,ShipCh_Marker51,736,509,270,262,261,6.6,29.1,149.6,3,2,35,7,204.0,6
+Ship channel,ShipCh_RioVista,736,503,189,180,181,5.4,20.0,92.9,0,2,11,0,234.1,5
+Upper Sacramento,DeltaCrossCh,736,468,377,333,351,3.9,10.8,32.1,0,20,27,0,80.0,9
+Upper Sacramento,Sac_AboveDCC,736,470,298,274,289,6.2,30.1,130.3,1,13,29,93,100.0,8
+Upper Sacramento,Sac_BelowGeorgiana,736,465,369,313,333,5.1,29.3,93.6,0,28,28,83,80.0,9
+Upper Sacramento,Sac_Freeport,714,477,473,463,454,6.0,30.1,177.9,3,30,90,2,156.2,10
