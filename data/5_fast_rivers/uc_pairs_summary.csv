@@ -1,0 +1,7 @@
+part,station,same_day_pairs,matched_pairs,median_fnu,p95_fnu,max_fnu,n_b11,n_zero_band,n_provisional,years,enough
+Colorado_Gunnison,Cameo,280,259,17.8,434.5,3603.1,25,8,6,7,True
+Colorado_Gunnison,Cisco,163,124,68.8,912.1,1490.0,3,9,0,5,True
+Colorado_Gunnison,GunnisonGJ,234,210,42.4,370.6,2731.9,23,9,14,6,True
+Colorado_Gunnison,StateLine,253,193,62.0,801.1,3739.7,23,11,30,6,True
+Green,GreenRiverUT,350,197,207.5,1205.5,2930.0,29,19,0,5,True
+Green,Jensen,302,248,27.7,450.8,2690.0,60,3,0,6,True
