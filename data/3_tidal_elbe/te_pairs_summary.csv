@@ -1,0 +1,9 @@
+part,station,clear_dates,same_day_pairs,matched_days,matched_hours,median,p95,max,n_b11,n_zero,years
+Hamburg,Blankenese,332,232,189,221,63.1,111.1,183.0,4,3,8
+Hamburg,Bunthaus,166,119,85,106,19.7,33.5,90.1,4,1,8
+Hamburg,Seemannshoeft,342,220,176,199,48.6,87.5,119.0,6,7,7
+Lower river,D1_Hanskalbsand,355,331,323,330,92.9,171.3,245.1,2,8,9
+Lower river,D2_Juelsand,347,325,319,325,98.2,209.2,283.5,3,14,9
+Lower river,D3_Pagensand,332,312,304,312,124.7,255.3,442.3,1,5,9
+Lower river,D4_Rhinplate,356,309,298,309,88.7,252.8,340.0,1,6,9
+Lower river,Grauerort,355,344,324,294,84.5,209.5,408.6,2,6,9
