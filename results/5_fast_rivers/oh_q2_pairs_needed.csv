@@ -1,0 +1,23 @@
+pairs,way,start,pairs_needed
+all,line,Delta,20
+up to 98,line,Delta,10
+all,mix,Delta,50
+up to 98,mix,Delta,50
+all,line,Elbe,10
+up to 98,line,Elbe,10
+all,mix,Elbe,50
+up to 98,mix,Elbe,10
+all,line,MK,20
+up to 98,line,MK,20
+all,mix,MK,20
+up to 98,mix,MK,20
+all,line,Nakdong,NA
+up to 98,line,Nakdong,20
+all,mix,Nakdong,NA
+up to 98,mix,Nakdong,100
+all,line,TidalElbe,20
+up to 98,line,TidalElbe,20
+all,mix,TidalElbe,NA
+up to 98,mix,TidalElbe,NA
+all,local,none,50
+up to 98,local,none,20

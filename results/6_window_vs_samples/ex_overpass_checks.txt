@@ -1,0 +1,5 @@
+05_judge_overpass.R
+rf, 1 year(s) | D1 planning replaces widening: 0 of 6 -> FAIL | D2 widening helps after planning: 5 of 6 -> PASS
+rf, 4 year(s) | D1 planning replaces widening: 0 of 6 -> FAIL | D2 widening helps after planning: 1 of 6 -> FAIL
+lm, 1 year(s) | D1 planning replaces widening: 0 of 6 -> FAIL | D2 widening helps after planning: 2 of 6 -> FAIL
+lm, 4 year(s) | D1 planning replaces widening: 1 of 6 -> FAIL | D2 widening helps after planning: 0 of 6 -> FAIL

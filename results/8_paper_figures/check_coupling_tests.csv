@@ -1,0 +1,7 @@
+"test","spearman","p_exact","null_mean"
+"ratio against rise in % (Fig. 5a)",0.964285714285714,0.00138888888888889,0
+"change alone against rise in %",0.964285714285714,0.00138888888888889,0
+"change / spread of the river against rise in %",0.714285714285714,0.0440476190476191,0
+"change alone against added squared error",0.928571428571428,0.00337301587301587,0
+"model error alone against rise in %",0.107142857142857,0.41984126984127,0
+"Fig. 5a, added error shuffled between systems, division by the model error kept",0.964285714285714,0.00119047619047619,0.0144557823129252

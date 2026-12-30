@@ -1,0 +1,4 @@
+02_judge_exchange_rate.R
+rf | A: within 1.5 in 5 of 6, error 0.348 vs common value 0.573 -> PASS | B: higher at 200 in 4 of 6 -> pass | C: narrower in 4 of 6 -> PASS
+rfbig | A: within 1.5 in 5 of 6, error 0.317 vs common value 0.553 -> PASS | B: higher at 200 in 4 of 6 -> pass | C: narrower in 4 of 6 -> PASS
+lm | A: within 1.5 in 5 of 6, error 0.275 vs common value 0.493 -> PASS | B: higher at 200 in 5 of 6 -> pass | C: narrower in 6 of 6 -> PASS
