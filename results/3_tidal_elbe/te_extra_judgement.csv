@@ -1,0 +1,47 @@
+system,test,unseen,comparison,tested_on,RMSE_change_pct,lo,hi
+tidal Elbe,1 field value,both,image against daily,image,-7.166567275552604,-8.915745714537572,-5.472539559764082
+tidal Elbe,1 field value,both,image against daily,hour,-4.819225075221912,-6.763342547005029,-2.9089576533222377
+tidal Elbe,1 field value,both,image against daily,daily,3.208668334800935,0.9711654155205002,5.301292036866383
+tidal Elbe,1 field value,both,hour against daily,image,-6.318651659108754,-7.570977561633467,-5.045499776214295
+tidal Elbe,1 field value,both,hour against daily,hour,-4.9249007836413945,-6.317396914782701,-3.48919940956072
+tidal Elbe,1 field value,both,hour against daily,daily,0.7685567813724425,-0.9006958858257347,2.3998202367219337
+tidal Elbe,1 field value,both,hour against image,image,0.9133731152231261,0.1714174640706767,1.708667766138089
+tidal Elbe,2 algorithm,both,"xgboost against rf, image",image,0.062454551113000356,-1.675551061516671,1.8914006696342216
+tidal Elbe,2 algorithm,both,"simple against rf, image",image,31.80865423456465,27.857751717740992,36.09022008108761
+tidal Elbe,3 tide,both,"rftide against rf, image",image,0.8997837425586352,0.33589534435326585,1.501850777181963
+tidal Elbe,2 algorithm,both,"xgboost against rf, hour",hour,-0.726478313657275,-2.605081570892285,1.233679698077883
+tidal Elbe,2 algorithm,both,"simple against rf, hour",hour,30.497518369794996,26.468076790244588,34.78130025238522
+tidal Elbe,3 tide,both,"rftide against rf, hour",hour,0.45578434596473816,-0.22108715893009306,1.1532576221940294
+tidal Elbe,2 algorithm,both,"xgboost against rf, daily",daily,-0.36786219016557986,-1.9738493270607813,1.2833857344251598
+tidal Elbe,2 algorithm,both,"simple against rf, daily",daily,19.99837207535633,16.66320396229822,23.649835953114547
+tidal Elbe,3 tide,both,"rftide against rf, daily",daily,-1.787520678449872,-2.7391241058887688,-0.8170465516890849
+tidal Elbe,1 field value,year,image against daily,image,-7.634059946758698,-9.575534160763087,-5.770670605999436
+tidal Elbe,1 field value,year,image against daily,hour,-4.45859357154742,-6.5882860734479465,-2.403780062986871
+tidal Elbe,1 field value,year,image against daily,daily,6.728534142301901,4.128811666229771,9.078566566681499
+tidal Elbe,1 field value,year,hour against daily,image,-7.256583240216874,-8.609448190482839,-5.896232107429954
+tidal Elbe,1 field value,year,hour against daily,hour,-5.330674789887135,-6.872170975708541,-3.770611745724407
+tidal Elbe,1 field value,year,hour against daily,daily,2.981571544176864,1.1679923306352147,4.718961131283728
+tidal Elbe,1 field value,year,hour against image,image,0.4086752176443387,-0.3968727967168703,1.220004432925305
+tidal Elbe,2 algorithm,year,"xgboost against rf, image",image,0.19601405618021595,-1.5858486172589275,2.0921322841556798
+tidal Elbe,2 algorithm,year,"simple against rf, image",image,35.34800801819038,31.294700600639654,39.771538394657
+tidal Elbe,3 tide,year,"rftide against rf, image",image,-0.15445482740165106,-0.8532104922936276,0.5694100225048982
+tidal Elbe,2 algorithm,year,"xgboost against rf, hour",hour,0.29687619118905495,-1.6550948025597236,2.38598325389999
+tidal Elbe,2 algorithm,year,"simple against rf, hour",hour,35.58875377502015,31.398717625897433,40.12462956012326
+tidal Elbe,3 tide,year,"rftide against rf, hour",hour,-0.6917358510522442,-1.5132377307345033,0.1988622145317042
+tidal Elbe,2 algorithm,year,"xgboost against rf, daily",daily,0.4366021118381136,-1.195578027907766,2.154387472805617
+tidal Elbe,2 algorithm,year,"simple against rf, daily",daily,25.1121436775636,21.59444814686334,29.17953964264073
+tidal Elbe,3 tide,year,"rftide against rf, daily",daily,-2.9766428565905723,-4.0907181229336915,-1.8826443640392871
+Delta,1 field value,both,image against daily,image,-1.928796615350048,-2.6276117507365813,-1.2973357981596894
+Delta,1 field value,both,image against daily,hour,-1.8536310972832593,-2.582882119354751,-1.1891052172297947
+Delta,1 field value,both,image against daily,daily,-0.17384583192139313,-0.8891490267246582,0.5182929726522447
+Delta,1 field value,both,hour against daily,image,-1.8010546003495387,-2.4597078655315583,-1.1828837521063986
+Delta,1 field value,both,hour against daily,hour,-1.7553437385538606,-2.463130152786084,-1.1254608340796666
+Delta,1 field value,both,hour against daily,daily,-0.1581709443414625,-0.804093072225805,0.4847770262797361
+Delta,1 field value,both,hour against image,image,0.1302543566223946,-0.16821630128077691,0.4153979143134888
+Delta,1 field value,year,image against daily,image,-2.2779203952712046,-2.9773127646352444,-1.6302941161022577
+Delta,1 field value,year,image against daily,hour,-2.1227399082213716,-2.8779485701513248,-1.4416983326317698
+Delta,1 field value,year,image against daily,daily,0.640869285307244,-0.05498654793991559,1.3972227517419813
+Delta,1 field value,year,hour against daily,image,-2.087556699060833,-2.8217985341411973,-1.4016148439644502
+Delta,1 field value,year,hour against daily,hour,-2.0250328166455223,-2.810069151334239,-1.2848888933359603
+Delta,1 field value,year,hour against daily,daily,0.502009389472291,-0.20307990576184626,1.1908667102345372
+Delta,1 field value,year,hour against image,image,0.19480111043519432,-0.1429140410659155,0.5289406296080739

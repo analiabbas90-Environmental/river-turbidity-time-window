@@ -1,0 +1,50 @@
+"","limit_days"
+"both rivers",1
+"Missouri",1
+"Kansas",1
+"high days",0
+"normal days",4
+"station DeSoto",1
+"station LakeQuivira",1
+"station Ogden",4
+"station Topeka",1
+"station Wamego",2
+"station CouncilBluffs",1
+"station Hermann",1
+"station LaPlatte",1
+"station Napoleon",1
+"station Omaha",1
+"station Randolph",1
+"station StJoseph",1
+"both rivers, small forests",1
+"only before the image",1
+"only after the image",1
+"unseen stations",2
+"trained only on Missouri",1
+"trained only on Kansas",1
+"gaps to 10 days",NA
+"without DeSoto",1
+"without LakeQuivira",1
+"without Ogden",1
+"without Topeka",1
+"without Wamego",1
+"without CouncilBluffs",1
+"without Hermann",1
+"without LaPlatte",1
+"without Napoleon",1
+"without Omaha",1
+"without Randolph",1
+"without StJoseph",1
+"without 2017",1
+"without 2018",1
+"without 2019",1
+"without 2020",1
+"without 2021",1
+"without 2022",1
+"without 2023",1
+"without 2024",1
+"without 2025",1
+"without 2026",1
+"without provisional",1
+"without above 98",3
+"without possible sand",1

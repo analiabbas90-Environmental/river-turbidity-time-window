@@ -1,0 +1,5 @@
+start,way,pairs,n,median_ratio,ratio_all_pairs
+Elbe,unchanged,all,0,1.7529105217092,1.85132542217639
+Elbe,unchanged,up to 98,0,1.21050704811728,1.21138413150517
+Elbe,"old data, log target",all,0,2.05061170345351,2.17898923654161
+Elbe,"old data, log target",up to 98,0,1.305508808827,1.33133554422929

@@ -1,0 +1,7 @@
+"question","estimate","value","lo","hi"
+"error with 6 h gap against 24 h gap, %","single",1.52426834493123,0.720926826149649,2.35110524651658
+"error with 6 h gap against 24 h gap, %","avg10",1.59817444668253,0.783467441038764,2.43212160674294
+"trained on daily mean against value at the image, % error, tested on image","single",2.45282157238443,1.76613124677884,3.14328806458194
+"trained on daily mean against value at the image, % error, tested on daily","single",-0.432513809324333,-1.10012168849922,0.253604950066423
+"R2, trained and tested on value at the image","single",0.838167511905266,NA,NA
+"R2, trained and tested on daily mean","single",0.836939549910544,NA,NA
