@@ -1,0 +1,15 @@
+site,station,lon,lat,x_utm,y_utm,tile,images,dist_land_m,basis
+S02022,Hoesang,128.259641,36.451428,433655.0,4034275.0,52SDF,19,117,"Gyeongcheon bridge, about 2 km above Sangju weir"
+S02020,Sinam,128.307159,36.403392,437875.0,4028915.0,52SDF,16,100,"Jungdong bridge, road number 392"
+S02021,Dogae,128.342184,36.269984,440915.0,4014095.0,52SDF,17,89,"Ilseon bridge, 5 km above Gumi weir"
+S02012,Haepyeong,128.366861,36.192044,443075.0,4005435.0,52SDF,20,146,"Sungseon bridge, 5 km below the Gam river"
+S02019,Gumi,128.392386,36.083989,445295.0,3993435.0,52SDF,19,72,"Nam-Gumi bridge, below the works outlet"
+S02015,Chilgok,128.387406,36.067375,444835.0,3991595.0,52SDE,22,126,"Nakdong bridge, 6.9 km above Chilgok weir"
+S02003,Waegwan,128.391645,35.978141,445155.0,3981695.0,52SDE,21,128,"Second Waegwan bridge, 4.5 km below Chilgok weir"
+S02009,Dasan,128.409895,35.850927,446715.0,3967575.0,52SDE,21,184,"Woram pump station, 5 km above Gangjeong-Goryeong weir"
+S02002,Goryeong,128.38515,35.756675,444415.0,3957135.0,52SDE,20,141,"Goryeong bridge, 3.5 km above Dalseong weir"
+S02005,Jeokpo,128.355134,35.610635,441595.0,3940955.0,52SDE,19,141,"Yulji bridge, 3 km above Hapcheon-Changnyeong weir"
+S02007,Chilseo,128.447437,35.385319,449815.0,3915915.0,52SDE,12,100,1 km below the Nam river
+S02006,Cheongam,128.518289,35.394639,456255.0,3916915.0,52SDE,12,161,3.5 km above Changnyeong-Haman weir
+S02008,Changam,128.831488,35.383039,484695.0,3915535.0,52SDE,13,209,"Sin-Samnangjin bridge, 1.2 km below the Miryang river"
+S02017,Sangdong,128.934352,35.347792,494035.0,3911615.0,52SDE,11,156,"bank at Yeocha-ri, 5 km above Maeri intake"
