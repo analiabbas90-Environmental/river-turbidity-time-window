@@ -1,0 +1,30 @@
+# Copy this file to ".Renviron" in the repository folder and change the paths.
+# Restart R after editing. The real .Renviron is ignored by git.
+# <data root> = the folder made by 00_prepare_data_root.py. Here: E:/More River Researchs
+
+# studies 1 and 2 (Missouri + Kansas, California Delta)
+THIRD_ROOT=E:/More River Researchs/third_river
+# study 3 (tidal Elbe)
+FOURTH_ROOT=E:/More River Researchs/fourth_river
+# study 4 (Nakdong)
+NAKDONG_ROOT=E:/More River Researchs/nakdong
+# study 5 (Upper Colorado, Ohio basin)
+FAST_ROOT=E:/More River Researchs/fast_rivers
+# study 6 (window against number of samples); EX_CODE = folder of its scripts
+EX_ROOT=E:/More River Researchs/exchange_rate
+EX_DATA=E:/More River Researchs/exchange_rate/data
+EX_CODE=studies/6_window_vs_samples
+# study 7 (patterns, needs data that are not public)
+PATTERN_ROOT=E:/More River Researchs/patterns
+
+# Pairs of the earlier studies, only for the scripts "transfer_repair"
+THIRD_DATA=E:/More River Researchs/third_river/data/processed
+TIDAL_PAIRS=E:/More River Researchs/fourth_river/pairs
+NAKDONG_PAIRS=E:/More River Researchs/nakdong/pairs
+# Folder with data/vistula and data/processed of the Elbe (Saxony) study; not public
+ELBE_ROOT=E:/More River Researchs/elbe_saxony
+
+# study 8 (paper figures): folder with tables, data and figures; raw-unit runs; the whole data root
+P2_ROOT=E:/More River Researchs/paper2
+RAW_OUT=E:/More River Researchs/paper2/raw_runs
+PRJ=E:/More River Researchs
