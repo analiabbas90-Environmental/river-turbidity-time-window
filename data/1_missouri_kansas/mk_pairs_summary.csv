@@ -1,0 +1,13 @@
+river,station,clear_dates,same_day_pairs,matched_pairs,median_fnu,p95_fnu,max_fnu,n_above98,n_sand_b11,n_provisional,years
+Kansas,DeSoto,587,539,463,38.6,327.4,717.0,125,15,6,10
+Kansas,LakeQuivira,624,601,547,34.5,275.0,776.0,118,41,7,10
+Kansas,Ogden,336,132,111,28.4,335.5,442.0,20,22,22,4
+Kansas,Topeka,290,255,221,40.2,339.3,1080.0,65,13,32,9
+Kansas,Wamego,353,335,307,30.8,274.3,564.0,59,16,16,10
+Missouri,CouncilBluffs,313,155,116,25.2,103.1,445.0,9,3,0,6
+Missouri,Hermann,328,283,226,58.5,322.6,604.0,90,5,23,10
+Missouri,LaPlatte,356,186,166,23.8,79.4,303.0,6,9,0,6
+Missouri,Napoleon,337,140,128,32.9,237.5,770.0,28,4,13,4
+Missouri,Omaha,344,169,118,25.2,70.9,145.0,5,6,0,6
+Missouri,Randolph,663,629,542,37.3,225.8,924.0,98,35,12,10
+Missouri,StJoseph,671,643,614,26.9,179.7,663.0,82,40,20,10
