@@ -1,0 +1,28 @@
+# ---- data that must not be published (see docs/data_sources.md) ----
+*PRIVATE*
+data_private/
+tables_private/
+vistula*
+elbe_matchups*
+nk_field_daily*
+nk_pairs*
+nk_labels_long*
+nk_s2_predictions*
+*_q2_old_predictions*
+accuracy_pairs*
+*.rds
+*.RData
+
+# ---- local settings ----
+.Renviron
+.env
+*.Rproj.user/
+.Rproj.user/
+.Rhistory
+__pycache__/
+*.pyc
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+desktop.ini
