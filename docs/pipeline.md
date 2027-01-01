@@ -117,14 +117,24 @@ include the Vistula and the Elbe in Saxony, so only the code is here. The file
 `results/7_gap_summary.csv` (rise by gap for seven systems, rounded from the `q1` tables; Vistula not
 included) is an input of the paper figures.
 
-## 8. Paper figures — `studies/8_paper_figures/`, working folder `<root>/paper2`
+## 8. Paper figures and checks — `studies/8_paper_figures/`, working folder `<root>/paper2`
 
 | Step | Script | Does |
 |---|---|---|
 | 2 | `02_collect_tables.py` **private in part** | collects small tables from the studies. Its output is in `results/8_paper_figures/`; the file with single field values (for Fig. S1) is not |
-| 4 | `04_raw_unit_runs.R` | raw-unit runs, draws 1-40 (about 45 minutes on 4 cores) |
-| 5 | `05_post_hoc_checks.R` | `check_*.csv` |
 | 3 | `03_paper_figures.R` | Figures 1-7 and S1-S5. `Rscript 03_paper_figures.R 1 4` draws only Figures 1 and 4. Fig. S1 (number 11) needs the file that is not public |
+| 4 | `04_raw_unit_runs.R` | runs in turbidity units, draws 1-40 (about 45 minutes on 4 cores) |
+| 5 | `05_post_hoc_checks.R` | `check_*.csv` |
+| 6 | `06_map_images.py` | relief and Sentinel-2 pictures of Figures 1 and 2 (already in `data/8_paper_figures/img/`) |
+| 7 | `07_review_checks.R` **private in part** | `review_*.csv`, checks after an outside review. The inputs named in its header are outputs of the earlier studies; the parts with the Nakdong need the agency's field values, `transfer` needs `transfer.csv` of study 7 |
+| 8 | `08_year_checks.R` | `review_year_*.csv`, checks of the test year. `gap`, `plans` and `trade` run for one system, `report` collects them for all six (so it needs the Nakdong) |
+| 9 | `09_strict_trade_off.R` | `review_strict_rates.csv`, the trade-off test without training values from the test year. Run per system in parts of 25 draws, then `report` (needs all six systems and the main runs of study 6) |
 | - | `make_pdf.py` | review PDF of figures and captions (font path of Linux) |
 
-The figures are not final. The image files and captions will be added with the paper.
+Drawn figures with captions are in [`figures/`](../figures/README.md). The journal files (vector PDF) are
+not stored here.
+
+## 9. Independent check
+
+`independent_check.R` in the main folder runs steps of studies 3, 5 and 6 in an empty folder and compares
+the numbers with `results/`. Guide: [`independent_check.md`](independent_check.md).

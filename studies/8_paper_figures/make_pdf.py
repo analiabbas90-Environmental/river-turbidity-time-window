@@ -23,7 +23,7 @@ for p in txt:
         r = [[Paragraph(fmt(c.strip()), ParagraphStyle('t', parent=b, fontSize=7.5, leading=9)) for c in l.strip('|').split('|')] for l in p.split('\n') if not l.startswith('|--')]
         S += [Table(r, repeatRows=1, style=TableStyle([('LINEABOVE', (0, 0), (-1, 0), .7, colors.black), ('LINEBELOW', (0, 0), (-1, 0), .4, colors.black), ('LINEBELOW', (0, -1), (-1, -1), .7, colors.black), ('VALIGN', (0, 0), (-1, -1), 'TOP')])), Spacer(1, 8)]; continue
     if m:
-        f = glob.glob(f'{root}/figures/Figure_{m[1]}_*.png')[0]; i = P.open(f).convert('RGB'); i.thumbnail((1645, 2400)); o = root + '/figures/_' + m[1] + '.jpg'; i.save(o, quality=93); w = 190 * mm
+        f = glob.glob(f'{root}/figures/Figure_{m[1]}_*.png')[0]; i = P.open(f).convert('RGB'); i.thumbnail((1645, 2400)); o = root + '/figures/_' + m[1] + '.jpg'; i.save(o, quality=93); w = (175 if m[1] == '1' else 190) * mm
         S += [PageBreak(), Image(o, w, w * i.height / i.width), Spacer(1, 5)]
     S += [Paragraph(fmt(p), b), Spacer(1, 6)]
 SimpleDocTemplate(root + '/figures/Paper2_figures_with_captions.pdf', pagesize=A4, leftMargin=10*mm-6, rightMargin=10*mm-6, topMargin=10*mm, bottomMargin=9*mm, title='Paper 2: figures and captions').build(S)

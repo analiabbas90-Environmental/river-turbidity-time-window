@@ -49,4 +49,9 @@ Prefixes: `mk` Missouri + Kansas, `dl` California Delta, `te` tidal Elbe, `nk` N
 | `*q3_*` | stations or dates; `m` = number of stations |
 | `*_compare_*` | change of turbidity, model error and rise in three systems |
 | `ex_*` | study 6. `n`, `n0` = number of samples, `k` = gap, `w` = window, `T` or `years` = years of sampling, `plan` = unplanned, overpass or clear-sky visits |
-| `check_*` | post hoc checks |
+| `check_*` | post hoc checks (`05_post_hoc_checks.R`) |
+| `review_blocks`, `review_high`, `review_refit*`, `review_plans`, `review_line`, `review_transfer*` | checks after an outside review (`07_review_checks.R`). `lo`-`hi` = 95 % interval; `*_duan` = with the smearing factor; `ratio_no_offset` = transfer after removing the mean offset |
+| `review_year_*` | checks of the test year (`08_year_checks.R`). `version` = `main`, `strict`, `buffer`, `past` |
+| `review_strict_rates` | samples with a gap per same-day sample (`09_strict_trade_off.R`): `main` run and `strict` run; `Inf` = not reached with 800 samples |
+| `stations_60_samples` | separate stations test with 60 samples per station: median of 20 draws, by number of stations `m` |
+| `ex_reference_draws_1_25` | random forest, medians of the first 25 of 200 draws; used only by `independent_check.R` |

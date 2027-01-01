@@ -1,0 +1,256 @@
+"test","model","system","k","n","w","T","plan","rmse"
+"trade-off","rf","te",0,25,NA,NA,NA,0.576880886364781
+"trade-off","rf","te",1,25,NA,NA,NA,0.576319627914623
+"trade-off","rf","te",2,25,NA,NA,NA,0.573574597988028
+"trade-off","rf","te",3,25,NA,NA,NA,0.577444818417466
+"trade-off","rf","te",0,50,NA,NA,NA,0.544620760554667
+"trade-off","rf","te",1,50,NA,NA,NA,0.546278865648714
+"trade-off","rf","te",2,50,NA,NA,NA,0.543241755036285
+"trade-off","rf","te",3,50,NA,NA,NA,0.544522339271705
+"trade-off","rf","te",0,100,NA,NA,NA,0.526667633854884
+"trade-off","rf","te",1,100,NA,NA,NA,0.527772561785589
+"trade-off","rf","te",2,100,NA,NA,NA,0.529164290740853
+"trade-off","rf","te",3,100,NA,NA,NA,0.528671682275692
+"trade-off","rf","te",0,200,NA,NA,NA,0.516730807339987
+"trade-off","rf","te",1,200,NA,NA,NA,0.515981419830811
+"trade-off","rf","te",2,200,NA,NA,NA,0.514967605322355
+"trade-off","rf","te",3,200,NA,NA,NA,0.516056450733482
+"trade-off","rf","te",0,400,NA,NA,NA,0.501607695285401
+"trade-off","rf","te",1,400,NA,NA,NA,0.502759630506378
+"trade-off","rf","te",2,400,NA,NA,NA,0.50143790898008
+"trade-off","rf","te",3,400,NA,NA,NA,0.50068614538152
+"trade-off","rf","te",0,800,NA,NA,NA,0.489494515125338
+"trade-off","rf","te",1,800,NA,NA,NA,0.488165806011981
+"trade-off","rf","te",2,800,NA,NA,NA,0.488014213959867
+"trade-off","rf","te",3,800,NA,NA,NA,0.488350480897969
+"field plan","rf","te",NA,NA,0,1,"unplanned",0.687130634814445
+"field plan","rf","te",NA,NA,1,1,"unplanned",0.616367481257329
+"field plan","rf","te",NA,NA,2,1,"unplanned",0.609571083287104
+"field plan","rf","te",NA,NA,3,1,"unplanned",0.600356785312817
+"field plan","rf","te",NA,NA,0,2,"unplanned",0.619566387927379
+"field plan","rf","te",NA,NA,1,2,"unplanned",0.580246976054693
+"field plan","rf","te",NA,NA,2,2,"unplanned",0.569718102408054
+"field plan","rf","te",NA,NA,3,2,"unplanned",0.565651116424736
+"field plan","rf","te",NA,NA,0,4,"unplanned",0.577916635975
+"field plan","rf","te",NA,NA,1,4,"unplanned",0.54640878802954
+"field plan","rf","te",NA,NA,2,4,"unplanned",0.539110907759338
+"field plan","rf","te",NA,NA,3,4,"unplanned",0.535619145306176
+"field plan","rf","te",NA,NA,0,1,"pass",0.624165420220951
+"field plan","rf","te",NA,NA,1,1,"pass",0.622222945705192
+"field plan","rf","te",NA,NA,2,1,"pass",0.612290822487876
+"field plan","rf","te",NA,NA,3,1,"pass",0.596966512620164
+"field plan","rf","te",NA,NA,0,2,"pass",0.5803181087171
+"field plan","rf","te",NA,NA,1,2,"pass",0.580925732903703
+"field plan","rf","te",NA,NA,2,2,"pass",0.569311703805338
+"field plan","rf","te",NA,NA,3,2,"pass",0.563427632735119
+"field plan","rf","te",NA,NA,0,4,"pass",0.551620873053878
+"field plan","rf","te",NA,NA,1,4,"pass",0.549940182307102
+"field plan","rf","te",NA,NA,2,4,"pass",0.53537802929372
+"field plan","rf","te",NA,NA,3,4,"pass",0.532510187972269
+"field plan","rf","te",NA,NA,0,1,"clear",0.596124478428533
+"field plan","rf","te",NA,NA,0,2,"clear",0.55938266224035
+"field plan","rf","te",NA,NA,0,4,"clear",0.528322011455808
+"trade-off","rf","dl",0,25,NA,NA,NA,0.631254689516448
+"trade-off","rf","dl",1,25,NA,NA,NA,0.64024651645332
+"trade-off","rf","dl",2,25,NA,NA,NA,0.641695460941773
+"trade-off","rf","dl",3,25,NA,NA,NA,0.64847716468233
+"trade-off","rf","dl",0,50,NA,NA,NA,0.549668888706719
+"trade-off","rf","dl",1,50,NA,NA,NA,0.550707779797726
+"trade-off","rf","dl",2,50,NA,NA,NA,0.555015050986083
+"trade-off","rf","dl",3,50,NA,NA,NA,0.55587333513166
+"trade-off","rf","dl",0,100,NA,NA,NA,0.481082976520592
+"trade-off","rf","dl",1,100,NA,NA,NA,0.490022231025463
+"trade-off","rf","dl",2,100,NA,NA,NA,0.493248515659416
+"trade-off","rf","dl",3,100,NA,NA,NA,0.498218432863658
+"trade-off","rf","dl",0,200,NA,NA,NA,0.446414759865444
+"trade-off","rf","dl",1,200,NA,NA,NA,0.452577763552741
+"trade-off","rf","dl",2,200,NA,NA,NA,0.455958017415417
+"trade-off","rf","dl",3,200,NA,NA,NA,0.461556411077094
+"trade-off","rf","dl",0,400,NA,NA,NA,0.419150986890698
+"trade-off","rf","dl",1,400,NA,NA,NA,0.425026052841208
+"trade-off","rf","dl",2,400,NA,NA,NA,0.431971843889687
+"trade-off","rf","dl",3,400,NA,NA,NA,0.436374531945857
+"trade-off","rf","dl",0,800,NA,NA,NA,0.404006461189519
+"trade-off","rf","dl",1,800,NA,NA,NA,0.411268992444735
+"trade-off","rf","dl",2,800,NA,NA,NA,0.41720133149506
+"trade-off","rf","dl",3,800,NA,NA,NA,0.421800446732447
+"field plan","rf","dl",NA,NA,0,1,"unplanned",0.833843967620719
+"field plan","rf","dl",NA,NA,1,1,"unplanned",0.693685152090768
+"field plan","rf","dl",NA,NA,2,1,"unplanned",0.644456725165354
+"field plan","rf","dl",NA,NA,3,1,"unplanned",0.635270185724055
+"field plan","rf","dl",NA,NA,0,2,"unplanned",0.709694637624681
+"field plan","rf","dl",NA,NA,1,2,"unplanned",0.609695741723712
+"field plan","rf","dl",NA,NA,2,2,"unplanned",0.573675441589829
+"field plan","rf","dl",NA,NA,3,2,"unplanned",0.565192718453805
+"field plan","rf","dl",NA,NA,0,4,"unplanned",0.611570431661954
+"field plan","rf","dl",NA,NA,1,4,"unplanned",0.528057376991903
+"field plan","rf","dl",NA,NA,2,4,"unplanned",0.509328189580485
+"field plan","rf","dl",NA,NA,3,4,"unplanned",0.504426351427946
+"field plan","rf","dl",NA,NA,0,1,"pass",0.65010953152204
+"field plan","rf","dl",NA,NA,1,1,"pass",0.65010953152204
+"field plan","rf","dl",NA,NA,2,1,"pass",0.645509724439853
+"field plan","rf","dl",NA,NA,3,1,"pass",0.642279083240826
+"field plan","rf","dl",NA,NA,0,2,"pass",0.563206047884411
+"field plan","rf","dl",NA,NA,1,2,"pass",0.563206047884411
+"field plan","rf","dl",NA,NA,2,2,"pass",0.563006035738544
+"field plan","rf","dl",NA,NA,3,2,"pass",0.563006035738544
+"field plan","rf","dl",NA,NA,0,4,"pass",0.501194194826019
+"field plan","rf","dl",NA,NA,1,4,"pass",0.501194194826019
+"field plan","rf","dl",NA,NA,2,4,"pass",0.502029168174254
+"field plan","rf","dl",NA,NA,3,4,"pass",0.501720609916892
+"field plan","rf","dl",NA,NA,0,1,"clear",0.607747983509869
+"field plan","rf","dl",NA,NA,0,2,"clear",0.541844927463801
+"field plan","rf","dl",NA,NA,0,4,"clear",0.489668021977396
+"trade-off","rf","oh",0,25,NA,NA,NA,0.682048877930101
+"trade-off","rf","oh",1,25,NA,NA,NA,0.688483315432918
+"trade-off","rf","oh",2,25,NA,NA,NA,0.708436305885493
+"trade-off","rf","oh",3,25,NA,NA,NA,0.730666782643836
+"trade-off","rf","oh",0,50,NA,NA,NA,0.606287142981482
+"trade-off","rf","oh",1,50,NA,NA,NA,0.617622909642742
+"trade-off","rf","oh",2,50,NA,NA,NA,0.641915132261909
+"trade-off","rf","oh",3,50,NA,NA,NA,0.6688163340907
+"trade-off","rf","oh",0,100,NA,NA,NA,0.54605427424262
+"trade-off","rf","oh",1,100,NA,NA,NA,0.558037967574584
+"trade-off","rf","oh",2,100,NA,NA,NA,0.579495830369631
+"trade-off","rf","oh",3,100,NA,NA,NA,0.611790754882506
+"trade-off","rf","oh",0,200,NA,NA,NA,0.493844705443439
+"trade-off","rf","oh",1,200,NA,NA,NA,0.505331535562837
+"trade-off","rf","oh",2,200,NA,NA,NA,0.532317663122925
+"trade-off","rf","oh",3,200,NA,NA,NA,0.565042510786081
+"trade-off","rf","oh",0,400,NA,NA,NA,0.459021562106652
+"trade-off","rf","oh",1,400,NA,NA,NA,0.468476096606554
+"trade-off","rf","oh",2,400,NA,NA,NA,0.493051730036147
+"trade-off","rf","oh",3,400,NA,NA,NA,0.529573301794452
+"trade-off","rf","oh",0,800,NA,NA,NA,0.430874982703735
+"trade-off","rf","oh",1,800,NA,NA,NA,0.440775743049049
+"trade-off","rf","oh",2,800,NA,NA,NA,0.470836006059422
+"trade-off","rf","oh",3,800,NA,NA,NA,0.503904386213151
+"field plan","rf","oh",NA,NA,0,1,"unplanned",0.835686235518193
+"field plan","rf","oh",NA,NA,1,1,"unplanned",0.679680403216633
+"field plan","rf","oh",NA,NA,2,1,"unplanned",0.643595591488802
+"field plan","rf","oh",NA,NA,3,1,"unplanned",0.643354081056662
+"field plan","rf","oh",NA,NA,0,2,"unplanned",0.703423219906921
+"field plan","rf","oh",NA,NA,1,2,"unplanned",0.603238215668311
+"field plan","rf","oh",NA,NA,2,2,"unplanned",0.574199526729402
+"field plan","rf","oh",NA,NA,3,2,"unplanned",0.573743922658434
+"field plan","rf","oh",NA,NA,0,4,"unplanned",0.612629492645187
+"field plan","rf","oh",NA,NA,1,4,"unplanned",0.533355185212673
+"field plan","rf","oh",NA,NA,2,4,"unplanned",0.518385984219737
+"field plan","rf","oh",NA,NA,3,4,"unplanned",0.521557769310212
+"field plan","rf","oh",NA,NA,0,1,"pass",0.70684398318818
+"field plan","rf","oh",NA,NA,1,1,"pass",0.705993850686688
+"field plan","rf","oh",NA,NA,2,1,"pass",0.640627041964779
+"field plan","rf","oh",NA,NA,3,1,"pass",0.632673916617622
+"field plan","rf","oh",NA,NA,0,2,"pass",0.613366964271738
+"field plan","rf","oh",NA,NA,1,2,"pass",0.611404577078174
+"field plan","rf","oh",NA,NA,2,2,"pass",0.575125113832058
+"field plan","rf","oh",NA,NA,3,2,"pass",0.57183334372347
+"field plan","rf","oh",NA,NA,0,4,"pass",0.542000391545467
+"field plan","rf","oh",NA,NA,1,4,"pass",0.540755582901545
+"field plan","rf","oh",NA,NA,2,4,"pass",0.525672231656549
+"field plan","rf","oh",NA,NA,3,4,"pass",0.520690986274437
+"field plan","rf","oh",NA,NA,0,1,"clear",0.588312649925617
+"field plan","rf","oh",NA,NA,0,2,"clear",0.532078703297042
+"field plan","rf","oh",NA,NA,0,4,"clear",0.485562630253225
+"trade-off","rf","mk",0,25,NA,NA,NA,0.589159431829508
+"trade-off","rf","mk",1,25,NA,NA,NA,0.601279246743222
+"trade-off","rf","mk",2,25,NA,NA,NA,0.622675140121622
+"trade-off","rf","mk",3,25,NA,NA,NA,0.644723185811306
+"trade-off","rf","mk",0,50,NA,NA,NA,0.52856691556735
+"trade-off","rf","mk",1,50,NA,NA,NA,0.544338811343701
+"trade-off","rf","mk",2,50,NA,NA,NA,0.575430001117634
+"trade-off","rf","mk",3,50,NA,NA,NA,0.594193869411646
+"trade-off","rf","mk",0,100,NA,NA,NA,0.486540098770148
+"trade-off","rf","mk",1,100,NA,NA,NA,0.50178619368324
+"trade-off","rf","mk",2,100,NA,NA,NA,0.530692888669836
+"trade-off","rf","mk",3,100,NA,NA,NA,0.560460468139183
+"trade-off","rf","mk",0,200,NA,NA,NA,0.456991038139143
+"trade-off","rf","mk",1,200,NA,NA,NA,0.468768897407504
+"trade-off","rf","mk",2,200,NA,NA,NA,0.497607660191316
+"trade-off","rf","mk",3,200,NA,NA,NA,0.528326164055093
+"trade-off","rf","mk",0,400,NA,NA,NA,0.426964107424807
+"trade-off","rf","mk",1,400,NA,NA,NA,0.44036657744913
+"trade-off","rf","mk",2,400,NA,NA,NA,0.469388396638745
+"trade-off","rf","mk",3,400,NA,NA,NA,0.49951738287517
+"trade-off","rf","mk",0,800,NA,NA,NA,0.402657520500143
+"trade-off","rf","mk",1,800,NA,NA,NA,0.416166705155911
+"trade-off","rf","mk",2,800,NA,NA,NA,0.444954628111197
+"trade-off","rf","mk",3,800,NA,NA,NA,0.473594379074756
+"field plan","rf","mk",NA,NA,0,1,"unplanned",0.871525561590837
+"field plan","rf","mk",NA,NA,1,1,"unplanned",0.652955191531432
+"field plan","rf","mk",NA,NA,2,1,"unplanned",0.624104297366782
+"field plan","rf","mk",NA,NA,3,1,"unplanned",0.613944841815053
+"field plan","rf","mk",NA,NA,0,2,"unplanned",0.67090692882641
+"field plan","rf","mk",NA,NA,1,2,"unplanned",0.578988200143517
+"field plan","rf","mk",NA,NA,2,2,"unplanned",0.566348041318982
+"field plan","rf","mk",NA,NA,3,2,"unplanned",0.558473431710209
+"field plan","rf","mk",NA,NA,0,4,"unplanned",0.582081503858116
+"field plan","rf","mk",NA,NA,1,4,"unplanned",0.516760439677021
+"field plan","rf","mk",NA,NA,2,4,"unplanned",0.51161887499269
+"field plan","rf","mk",NA,NA,3,4,"unplanned",0.512206390341129
+"field plan","rf","mk",NA,NA,0,1,"pass",0.631449057491572
+"field plan","rf","mk",NA,NA,1,1,"pass",0.64370672939159
+"field plan","rf","mk",NA,NA,2,1,"pass",0.61341342780161
+"field plan","rf","mk",NA,NA,3,1,"pass",0.612157828966973
+"field plan","rf","mk",NA,NA,0,2,"pass",0.566561514588321
+"field plan","rf","mk",NA,NA,1,2,"pass",0.566972169500305
+"field plan","rf","mk",NA,NA,2,2,"pass",0.554256355834676
+"field plan","rf","mk",NA,NA,3,2,"pass",0.549147897059947
+"field plan","rf","mk",NA,NA,0,4,"pass",0.506862404593187
+"field plan","rf","mk",NA,NA,1,4,"pass",0.507303893816461
+"field plan","rf","mk",NA,NA,2,4,"pass",0.505602007432804
+"field plan","rf","mk",NA,NA,3,4,"pass",0.501991277429379
+"field plan","rf","mk",NA,NA,0,1,"clear",0.552703650050077
+"field plan","rf","mk",NA,NA,0,2,"clear",0.507158962827383
+"field plan","rf","mk",NA,NA,0,4,"clear",0.464204125913893
+"trade-off","rf","uc",0,25,NA,NA,NA,0.91558337005428
+"trade-off","rf","uc",1,25,NA,NA,NA,0.948143978487542
+"trade-off","rf","uc",2,25,NA,NA,NA,0.99379287580641
+"trade-off","rf","uc",3,25,NA,NA,NA,1.01764581106003
+"trade-off","rf","uc",0,50,NA,NA,NA,0.817290512928466
+"trade-off","rf","uc",1,50,NA,NA,NA,0.861725091497126
+"trade-off","rf","uc",2,50,NA,NA,NA,0.91597281712799
+"trade-off","rf","uc",3,50,NA,NA,NA,0.949517416409918
+"trade-off","rf","uc",0,100,NA,NA,NA,0.760104679595955
+"trade-off","rf","uc",1,100,NA,NA,NA,0.796180302599826
+"trade-off","rf","uc",2,100,NA,NA,NA,0.87451228126604
+"trade-off","rf","uc",3,100,NA,NA,NA,0.920368877397473
+"trade-off","rf","uc",0,200,NA,NA,NA,0.721167309905462
+"trade-off","rf","uc",1,200,NA,NA,NA,0.760733424210424
+"trade-off","rf","uc",2,200,NA,NA,NA,0.820356550479165
+"trade-off","rf","uc",3,200,NA,NA,NA,0.88080913331984
+"trade-off","rf","uc",0,400,NA,NA,NA,0.695725089671101
+"trade-off","rf","uc",1,400,NA,NA,NA,0.739865077562554
+"trade-off","rf","uc",2,400,NA,NA,NA,0.80796633824811
+"trade-off","rf","uc",3,400,NA,NA,NA,0.859547196305586
+"trade-off","rf","uc",0,800,NA,NA,NA,0.683755480921634
+"trade-off","rf","uc",1,800,NA,NA,NA,0.721105484248499
+"trade-off","rf","uc",2,800,NA,NA,NA,0.790741768585193
+"trade-off","rf","uc",3,800,NA,NA,NA,0.847668782177136
+"field plan","rf","uc",NA,NA,0,1,"unplanned",1.2384861451692
+"field plan","rf","uc",NA,NA,1,1,"unplanned",0.902110555633359
+"field plan","rf","uc",NA,NA,2,1,"unplanned",0.913616458330274
+"field plan","rf","uc",NA,NA,3,1,"unplanned",0.921560886119519
+"field plan","rf","uc",NA,NA,0,2,"unplanned",0.960092309454367
+"field plan","rf","uc",NA,NA,1,2,"unplanned",0.837356828286243
+"field plan","rf","uc",NA,NA,2,2,"unplanned",0.846355781491312
+"field plan","rf","uc",NA,NA,3,2,"unplanned",0.841768418136873
+"field plan","rf","uc",NA,NA,0,4,"unplanned",0.823322335428237
+"field plan","rf","uc",NA,NA,1,4,"unplanned",0.770384320996169
+"field plan","rf","uc",NA,NA,2,4,"unplanned",0.778095967641712
+"field plan","rf","uc",NA,NA,3,4,"unplanned",0.780603078134887
+"field plan","rf","uc",NA,NA,0,1,"pass",0.936181757654749
+"field plan","rf","uc",NA,NA,1,1,"pass",0.926575744294503
+"field plan","rf","uc",NA,NA,2,1,"pass",0.914993517034745
+"field plan","rf","uc",NA,NA,3,1,"pass",0.9152495773558
+"field plan","rf","uc",NA,NA,0,2,"pass",0.836145819597032
+"field plan","rf","uc",NA,NA,1,2,"pass",0.834292705726393
+"field plan","rf","uc",NA,NA,2,2,"pass",0.837899188187934
+"field plan","rf","uc",NA,NA,3,2,"pass",0.84597474645148
+"field plan","rf","uc",NA,NA,0,4,"pass",0.746202664491226
+"field plan","rf","uc",NA,NA,1,4,"pass",0.745100292807615
+"field plan","rf","uc",NA,NA,2,4,"pass",0.762543709346388
+"field plan","rf","uc",NA,NA,3,4,"pass",0.771196054257961
+"field plan","rf","uc",NA,NA,0,1,"clear",0.823150821540805
+"field plan","rf","uc",NA,NA,0,2,"clear",0.779946430784116
+"field plan","rf","uc",NA,NA,0,4,"clear",0.719160362087821

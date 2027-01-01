@@ -8,6 +8,6 @@ scipy
 matplotlib
 # extra tests of the tidal Elbe (14_extra_tests_judge.py)
 xgboost
-# review PDF of the figures (make_pdf.py)
+# review PDF of the figures (make_pdf.py), map pictures (06_map_images.py)
 reportlab
 pillow

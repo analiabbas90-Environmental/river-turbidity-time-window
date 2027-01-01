@@ -1,14 +1,20 @@
 cff-version: 1.2.0
 message: "If you use this code or the result tables, please cite it as below."
-title: "Time window or more samples? Sentinel-2 turbidity models in six river systems: code and data"
+title: "More samples or closer samples? Designing field sampling strategies for satellite-based river turbidity monitoring: code and data"
 type: software
 authors:
   - family-names: Anali
     given-names: Abbas
     affiliation: "University of Milan (UniMi)"
     orcid: "https://orcid.org/0009-0000-3184-5872"
-version: 0.1.0
-date-released: 2026-12-30
+  - family-names: Rajabpour
+    given-names: Fahimeh
+    affiliation: "Politecnico di Torino"
+  - family-names: Ghassaban Khorasgani
+    given-names: Behnam
+    affiliation: "University of Milan (UniMi)"
+version: 0.2.1
+date-released: 2027-01-01
 license: MIT
 keywords:
   - Sentinel-2

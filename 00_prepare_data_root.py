@@ -8,7 +8,7 @@ Usage   : python 00_prepare_data_root.py "<data root>"                  (inside 
           add --with-results to copy the result tables too, so that the judging scripts can
           run without training the models again
 Needs   : Python 3.10 or newer with pandas and numpy. A few minutes, about 200 MB of disk space.
-Then    : set the environment variables of .Renviron.example."""
+Then    : set the environment variables of Renviron_example.txt."""
 import gzip, os, shutil, subprocess, sys
 from pathlib import Path
 
@@ -51,7 +51,8 @@ cp([*fr.glob("*_s2_predictors.csv")], fast / "data/raw/sentinel2")
 p2 = root / "paper2"
 for p in ("data", "tables", "figures", "raw_runs"):
     (p2 / p).mkdir(parents=True, exist_ok=True)
-cp((D / "8_paper_figures").glob("*.geojson"), p2 / "data")
+cp([*(D / "8_paper_figures").glob("*.geojson"), *(D / "8_paper_figures").glob("*.csv")], p2 / "data")
+shutil.copytree(D / "8_paper_figures/img", p2 / "data/img", dirs_exist_ok=True)
 
 run(S / "1_missouri_kansas/05_build_pairs.py", raw, pro / "usgs_daily_turbidity_2017_2026.csv", pro)
 run(S / "2_california_delta/13_build_pairs_delta.py", raw, pro, pro)

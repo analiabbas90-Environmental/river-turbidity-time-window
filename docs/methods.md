@@ -42,11 +42,43 @@ The same design is used in all systems. The full rules, with the date they were 
 
 Study 6 uses the random forest, a forest with larger end nodes, and a linear regression.
 
+## Details of study 6 (window against number of samples)
+
+- **Random samples.** For each of the 200 repeats and each test year, all pairs of the other years are put in one random
+  order, all stations together. A training set of n samples is the first n pairs of this order: no replacement, small
+  sets are part of large ones, and all gaps use the same images and the same side (before or after the image).
+- **Reading the curves.** The target is the median error of 50 (or 200) same-day samples. On the curve of a gap, the
+  first tested number of samples at or below the target is found, and the value is interpolated linearly between it and
+  the number before it, with both axes logarithmic. Curves are not extended: above 800 samples the result is "not
+  reached", and below 25 samples 25 is used.
+- **Field plans.** One year, two or four consecutive years are drawn from the years with at least 100 images, without the
+  test year. An image is used at most once, and a visit gives at most one pair (the nearest image).
+- **Overpass days.** No official calendar is used. The days come from the real dates of the clear images of each station:
+  each orbit returns every 5 days, so days of the 5-day cycle that hold at least 5 % of the images count as overpass
+  days. Visits are moved for each station separately, so the number of station visits stays the same, but the number of
+  field days can be higher.
+- **Programmes without samples ("worst error").** If a programme has no usable sample in at least one test year, this
+  repeat is ranked above all other errors. Only medians are reported, so no number is assumed. It happened only for
+  unplanned visits with same-day samples. If such test years are skipped instead, the gain of ±2 days after one year is
+  10-28 % and not 11-28 %; same-day samples stay the worst choice in all six systems.
+
+**Test year.** The year is assigned by the image. In the main runs a few training values close to the turn
+of the year were measured inside the test year (at most 1 % at a 2-day gap), and training years could be
+later than the test year. The tests therefore describe an unseen year, not a forecast.
+
 ## Checks planned after the results were known (post hoc)
 
-`studies/8_paper_figures/04_raw_unit_runs.R` and `05_post_hoc_checks.R`: the main results in raw
-turbidity units, the prediction rule without the shared model error, and the number of independent
-field samples.
+All in `studies/8_paper_figures/`:
+
+- `04_raw_unit_runs.R`, `05_post_hoc_checks.R`: main results in turbidity units, the prediction rule
+  without the shared model error, number of independent field samples.
+- `07_review_checks.R`: checks after an outside review. Bootstrap blocks of 7 to 60 days, high periods defined
+  without the image day, smearing correction (Duan, 1983), values of 1 or less left out, stability of the field
+  plans over the draws, prediction line without the Elbe in Saxony, transfer by unit and without the mean offset.
+- `08_year_checks.R`: checks of the test year after a second outside review. No training value from the test
+  year (`strict`), a buffer of 14 days around it (`buffer`), and past years only (`past`).
+- `09_strict_trade_off.R`: the whole trade-off test, 200 draws, without training values from the test year. For an image
+  near the turn of the year, the value on the other side of the image is used.
 
 ## Software
 

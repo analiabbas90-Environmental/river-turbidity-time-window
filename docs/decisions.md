@@ -12,6 +12,8 @@
 | Four narrow stations kept (Cameo, State Line, Gunnison, Lockport) | 60-80 m wide at low water; results without them are in the robustness tables |
 | Logarithm as target | Turbidity covers three orders of magnitude. The main results are therefore on the log scale, and raw units are reported as a check |
 | Sen2Cor L2A only | Same product in all systems and in the earlier studies |
+| Main runs keep the year of the **image** apart | This was the rule in the plans. The check `08_year_checks.R` shows that training values from the test year change the 2-day rise by 0.1 points at most |
+| Words "gap-sensitive" and "gap-tolerant" | They describe the model error, not the water. The tidal Elbe is gap-tolerant although its turbidity changes strongly within hours. The dated study plans still use "fast" and "slow" |
 | Data root outside the repository | Large files and private data stay out of git |
 
 ## Folder names

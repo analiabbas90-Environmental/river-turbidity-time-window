@@ -22,6 +22,6 @@ SOFTWARE.
 
 Note: this licence covers the code and the files written by the author in this
 repository. It does not cover third-party data (USGS, tidal
-Elbe portal kuestendaten.de, Copernicus Sentinel-2, OpenStreetMap, Natural Earth),
-which keep their own terms.
+Elbe portal kuestendaten.de, Copernicus Sentinel-2, OpenStreetMap, Natural Earth,
+Terrain Tiles), which keep their own terms.
 See docs/data_sources.md.

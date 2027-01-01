@@ -1,0 +1,45 @@
+system,m,draws,median_RMSE_log
+Delta,1,20,0.858688
+Delta,2,20,0.678595
+Delta,3,20,0.58496
+Delta,4,20,0.523863
+Delta,5,20,0.491089
+Delta,6,20,0.483188
+Delta,8,20,0.45524
+Delta,11,20,0.430058
+Delta,15,20,0.418771
+Delta,20,20,0.409184
+Missouri + Kansas,1,20,0.602717
+Missouri + Kansas,2,20,0.53253
+Missouri + Kansas,3,20,0.495184
+Missouri + Kansas,4,20,0.489511
+Missouri + Kansas,5,20,0.475249
+Missouri + Kansas,6,20,0.46156
+Missouri + Kansas,8,20,0.446647
+Missouri + Kansas,11,20,0.431155
+Nakdong,1,20,0.694326
+Nakdong,2,20,0.657044
+Nakdong,3,20,0.632251
+Nakdong,4,20,0.624102
+Nakdong,5,20,0.611214
+Nakdong,6,20,0.605288
+Nakdong,8,20,0.596334
+Nakdong,11,20,0.58631
+Nakdong,12,20,0.580138
+Ohio basin,1,20,0.804151
+Ohio basin,2,20,0.726217
+Ohio basin,3,20,0.608549
+Ohio basin,4,20,0.579105
+Ohio basin,5,20,0.535617
+Tidal Elbe,1,20,0.823358
+Tidal Elbe,2,20,0.61175
+Tidal Elbe,3,20,0.584757
+Tidal Elbe,4,20,0.570461
+Tidal Elbe,5,20,0.566014
+Tidal Elbe,6,20,0.560849
+Tidal Elbe,7,20,0.556545
+Upper Colorado,1,20,1.1103
+Upper Colorado,2,20,0.883592
+Upper Colorado,3,20,0.82942
+Upper Colorado,4,20,0.798179
+Upper Colorado,5,20,0.794275

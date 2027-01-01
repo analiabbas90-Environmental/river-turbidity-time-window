@@ -45,6 +45,10 @@ The files `*_s2_predictors*.csv` are such modified data: band medians of 3x3 pix
 |---|---|---|---|
 | River and lake areas | OpenStreetMap through Overture Maps, release 2026-12-16 | Open Database License (ODbL): © OpenStreetMap contributors, Overture Maps Foundation | `data/8_paper_figures/water_*.geojson` |
 | Land areas | Natural Earth | public domain | `data/8_paper_figures/world_land.geojson` |
+| Shaded relief of Figure 1 | Terrain Tiles (Mapzen), [AWS open data](https://registry.opendata.aws/terrain-tiles/) | free use with the source list below | `data/8_paper_figures/img/relief_*.png` |
+| True-colour image chips of Figures 1 and 2 | Sentinel-2 L2A, AWS open data (`sentinel-cogs`) | Copernicus, as above: contains modified Copernicus Sentinel data 2017-2025 | `data/8_paper_figures/img/chip_*.png`, `film_*.png` |
+
+**Sources of the relief data.** Terrain Tiles (Mapzen, AWS Open Data). United States 3DEP and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey; global ETOPO1 terrain data, U.S. National Oceanic and Atmospheric Administration; Europe terrain data produced using Copernicus data and information funded by the European Union (EU-DEM layers); ArcticDEM terrain data, created from DigitalGlobe, Inc., imagery and funded under National Science Foundation awards 1043681, 1559691 and 1542736; Austria terrain data © offene Daten Österreichs – Digitales Geländemodell (DGM) Österreich; Canada terrain data contains information licensed under the Open Government Licence – Canada; Mexico terrain data source: INEGI, Continental relief, 2016; Norway terrain data © Kartverket; United Kingdom terrain data © Environment Agency copyright and/or database right 2015, all rights reserved; Australia terrain data © Commonwealth of Australia (Geoscience Australia) 2017; New Zealand terrain data Copyright 2011 Crown copyright (c) Land Information New Zealand and the New Zealand Government (all rights reserved). Source of this list: https://github.com/tilezen/joerd/blob/master/docs/attribution.md
 
 ## Source notes for papers
 
