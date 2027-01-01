@@ -16,6 +16,8 @@ authors:
 version: 0.2.1
 date-released: 2027-01-01
 license: MIT
+doi: 10.5281/zenodo.25873524
+repository-code: "https://github.com/analiabbas90-Environmental/river-turbidity-time-window"
 keywords:
   - Sentinel-2
   - turbidity

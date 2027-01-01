@@ -1,5 +1,7 @@
 # More samples or closer samples? Designing field sampling strategies for satellite-based river turbidity monitoring
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25873524-blue)](https://doi.org/10.5281/zenodo.25873524)
+
 **Authors:** Abbas Anali (University of Milan), Fahimeh Rajabpour (Politecnico di Torino),
 Behnam Ghassaban Khorasgani (University of Milan)
 
@@ -107,5 +109,8 @@ the content. The full declaration is in the paper.
 
 ## Licence and citation
 
-Code: MIT (`LICENSE`). Data keep the terms of their sources. How to cite: `CITATION.cff`.
-A DOI (Zenodo) will be added when the paper is submitted.
+Code: MIT (`LICENSE`). Data keep the terms of their sources. Please cite the archived version (see also `CITATION.cff`):
+
+> Anali, A., Rajabpour, F., Ghassaban Khorasgani, B., 2027. More samples or closer samples? Designing field
+> sampling strategies for satellite-based river turbidity monitoring: code and data (version 0.2.1). Zenodo.
+> https://doi.org/10.5281/zenodo.25873524
